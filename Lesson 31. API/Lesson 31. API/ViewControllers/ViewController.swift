@@ -7,7 +7,7 @@
 
 import UIKit
 
-class ViewController: UIViewController, UITableViewDelegate {
+final class ViewController: UIViewController, UITableViewDelegate {
 
     // MARK: - Subviews
     private let updateListButton = UIButton(type: .system)
